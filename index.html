@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Max Lopez - UX and Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 font-['Inter'] transition-colors duration-300">
+    
+    <custom-header></custom-header>
+    
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <!-- Hero Section -->
+        <section class="hero bg-gray-100 dark:bg-gray-800 rounded-xl p-8 mb-12 flex flex-col md:flex-row items-center gap-8">
+            <img src="http://static.photos/people/640x360/42" alt="Photo of Max Lopez" class="w-48 h-48 rounded-full object-cover shadow-lg">
+            <div class="hero-text">
+                <h1 class="text-3xl md:text-4xl font-bold mb-4">Hi! Nice to meet you, I am a:</h1>
+                <ul class="space-y-2 mb-6">
+                    <li class="flex items-center gap-2">
+                        <i data-feather="user" class="w-5 h-5"></i>
+                        <span>UX Designer</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-feather="pen-tool" class="w-5 h-5"></i>
+                        <span>Brand Developer</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-feather="book" class="w-5 h-5"></i>
+                        <span>Book worm :3</span>
+                    </li>
+                </ul>
+                <p class="text-lg max-w-2xl">
+                    I create resonating experiences for brands and websites. 
+                    I'm dedicated to helping you connect with your audience by building and fostering an accessible, inclusive design for your brand.
+                </p>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values text-center mb-16">
+            <h2 class="text-3xl font-bold mb-12">The Values of Inclusive Design</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="value-card bg-gray-50 dark:bg-gray-800 p-6 rounded-xl">
+                    <div class="icon-container bg-blue-100 dark:bg-blue-900 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="users" class="w-8 h-8 text-blue-600 dark:text-blue-300"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Synergy</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Working through collaborations that are valuable and uplifting.
+                    </p>
+                </div>
+                <div class="value-card bg-gray-50 dark:bg-gray-800 p-6 rounded-xl">
+                    <div class="icon-container bg-green-100 dark:bg-green-900 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="leaf" class="w-8 h-8 text-green-600 dark:text-green-300"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Integrity</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Helping recognize and cultivate your dignity towards growth.
+                    </p>
+                </div>
+                <div class="value-card bg-gray-50 dark:bg-gray-800 p-6 rounded-xl">
+                    <div class="icon-container bg-purple-100 dark:bg-purple-900 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="handshake" class="w-8 h-8 text-purple-600 dark:text-purple-300"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Trust</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Prioritizing long-term partners over transactional relationships.
+                    </p>
+                </div>
+            </div>
+            <div class="max-w-3xl mx-auto space-y-4">
+                <p>Great design drives inclusive communities and allowing individuals to feel seen and valued</p>
+                <p>I believe UX design and branding are the most powerful ways to create meaningful connections between people and brands.</p>
+                <p>These are the touchpoints where audiences and brands interact, form impressions, and decide whether they trust your business.</p>
+                <button class="action-button mt-6 px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors duration-300">
+                    See it in action
+                </button>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects mb-16" id="projects">
+            <h2 class="text-3xl font-bold text-center mb-12">Project Sneak Peeks</h2>
+            <div class="tabs-container">
+                <div class="flex justify-center gap-4 mb-8">
+                    <button class="tab-btn px-4 py-2 rounded-lg font-medium bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors" data-tab="project1">User Experience</button>
+                    <button class="tab-btn px-4 py-2 rounded-lg font-medium bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors" data-tab="project2">Event Planning + Marketing</button>
+                    <button class="tab-btn px-4 py-2 rounded-lg font-medium bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors" data-tab="project3">Brand Development</button>
+                </div>
+                <div class="tab-content" id="project1">
+                    <div class="bg-gray-50 dark:bg-gray-800 rounded-xl p-8">
+                        <h3 class="text-2xl font-bold mb-4">SHEIN Customer Journey and Product Page Optimization</h3>
+                        <p class="mb-6">
+                            A comprehensive analysis of SHEIN's customer journey, identifying friction points in the product page and checkout flow. This project proposes improvements that strengthen user trust, reduce purchase hesitation, and streamline the path from browsing to conversion.
+                        </p>
+                        <img src="http://static.photos/technology/1024x576/1" alt="redesigned dutch bros homepage" class="w-full rounded-lg shadow-md mb-4">
+                        <a href="/dutchbros-project.html" class="text-blue-600 dark:text-blue-400 hover:underline">Click here to learn more!</a>
+</div>
+                </div>
+                <div class="tab-content hidden" id="project2">
+                    <div class="bg-gray-50 dark:bg-gray-800 rounded-xl p-8">
+                        <h3 class="text-2xl font-bold mb-4">Manifestation Workshop</h3>
+                        <p class="mb-6">
+                            Planned and led a manifestation-themed journaling workshop through ASU's Programming and Activities Board. 
+                            Alongside two coworkers, I guided students through reflective prompts and exercises to help them use journaling 
+                            as a tool for self-discovery and intentional life planning.
+                        </p>
+                        <img src="http://static.photos/education/1024x576/2" alt="Pic of me giving a presentation" class="w-full rounded-lg shadow-md mb-4">
+                    <a href="/manifestation-workshop.html" class="text-blue-600 dark:text-blue-400 hover:underline">Click here to learn more!</a>
+</div>
+                </div>
+                <div class="tab-content hidden" id="project3">
+                    <div class="bg-gray-50 dark:bg-gray-800 rounded-xl p-8">
+                        <h3 class="text-2xl font-bold mb-4">Website and Logo Redesign for Board Delights AZ</h3>
+                        <p class="mb-6">
+                            A full UX redesign focused on simplifying the ordering experience, improving product clarity, and creating a cohesive brand presence across desktop and mobile. Includes research, wireframes, testing, and final visual design.
+                        </p>
+                        <img src="http://static.photos/sport/1024x576/3" alt="Gym membership card design" class="w-full rounded-lg shadow-md mb-4">
+                        <a href="/board-delights-project.html" class="text-blue-600 dark:text-blue-400 hover:underline">Click here to learn more!</a>
+</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Carousel Section -->
+        <section class="carousel-section mb-16">
+            <h2 class="text-3xl font-bold text-center mb-8">Highlights</h2>
+            <p class="text-center mb-8">Pictures of my work as a Event Coordinator and Director for ASU.</p>
+            <div class="carousel-container">
+                <div class="carousel-slides flex gap-4 overflow-x-auto pb-4">
+                    <div class="carousel-slide min-w-[300px]">
+                        <img src="http://static.photos/education/640x360/1" alt="Event photo" class="w-full h-64 object-cover rounded-lg shadow-md">
+                    </div>
+                    <div class="carousel-slide min-w-[300px]">
+                        <img src="http://static.photos/education/640x360/2" alt="Event photo" class="w-full h-64 object-cover rounded-lg shadow-md">
+                    </div>
+                    <div class="carousel-slide min-w-[300px]">
+                        <img src="http://static.photos/education/640x360/3" alt="Event photo" class="w-full h-64 object-cover rounded-lg shadow-md">
+                    </div>
+                    <div class="carousel-slide min-w-[300px]">
+                        <img src="http://static.photos/education/640x360/4" alt="Event photo" class="w-full h-64 object-cover rounded-lg shadow-md">
+                    </div>
+                    <div class="carousel-slide min-w-[300px]">
+                        <img src="http://static.photos/education/640x360/5" alt="Event photo" class="w-full h-64 object-cover rounded-lg shadow-md">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="contact mb-16" id="contact">
+            <div class="bg-gray-50 dark:bg-gray-800 rounded-xl p-8 max-w-2xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-6">Contact</h2>
+                <p class="text-center mb-6">
+                    Design is about creating connections. 
+                    <br>Let's make something unforgettable. :D
+                </p>
+                <div class="flex justify-center">
+                    <button class="action-button mt-6 px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors duration-300">
+                        Reach Out Now
+                    </button>
+                </div>
+            </div>
+        </section>
+</main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+    <script>feather.replace();</script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>

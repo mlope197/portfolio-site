@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board Delights AZ - UX Research Case Study | Max Lopez</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <style>
+        /* Custom minimalist scrollbar for this page */
+        html { scroll-behavior: smooth; }
+        .research-card { transition: all 0.3s ease; }
+        .research-card:hover { transform: translateY(-4px); box-shadow: 0 10px 30px -10px rgba(0,0,0,0.1); }
+        .finding-border { border-left: 4px solid #9333ea; }
+    </style>
+</head>
+<body class="bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100 font-['Inter'] transition-colors duration-300 antialiased selection:bg-purple-100 dark:selection:bg-purple-900">
+    
+    <custom-header></custom-header>
+    
+    <main class="max-w-[1100px] mx-auto px-6 py-16 md:py-24">
+        
+        <!-- 1. Hero Section -->
+        <section class="mb-24">
+            <span class="inline-block py-1 px-3 rounded-full bg-purple-50 dark:bg-purple-900/30 text-purple-700 dark:text-purple-300 text-xs font-semibold tracking-wide uppercase mb-6">🧠 UX Research–Forward Case Study</span>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 tracking-tight leading-[1.1]">Reducing Decision Friction in Premium Online Catering</h1>
+            <p class="text-xl md:text-2xl text-gray-500 dark:text-gray-400 mb-10 font-light max-w-3xl">Research-Led Website Redesign for a Growing Local Catering Business</p>
+            
+            <!-- Quick Stats Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 py-8 border-y border-gray-100 dark:border-gray-800">
+                <div>
+                    <span class="block text-xs uppercase tracking-wider text-gray-400 mb-2">Role</span>
+                    <span class="font-semibold block">UX Researcher & Designer</span>
+                </div>
+                <div>
+                    <span class="block text-xs uppercase tracking-wider text-gray-400 mb-2">Context</span>
+                    <span class="font-semibold block">Senior Capstone | Real Client</span>
+                </div>
+                <div class="col-span-2">
+                    <span class="block text-xs uppercase tracking-wider text-gray-400 mb-2">Research Snapshot</span>
+                    <div class="flex flex-wrap gap-2 text-sm">
+                        <span class="bg-gray-50 dark:bg-gray-800 px-2 py-1 rounded text-gray-600 dark:text-gray-300">1 Stakeholder Interview</span>
+                        <span class="bg-gray-50 dark:bg-gray-800 px-2 py-1 rounded text-gray-600 dark:text-gray-300">~12 Customer Convos</span>
+                        <span class="bg-gray-50 dark:bg-gray-800 px-2 py-1 rounded text-gray-600 dark:text-gray-300">3 Competitive Audits</span>
+                        <span class="bg-gray-50 dark:bg-gray-800 px-2 py-1 rounded text-gray-600 dark:text-gray-300">3 Prototype Iterations</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 rounded-xl overflow-hidden bg-gray-50 dark:bg-gray-800">
+                <img src="http://static.photos/food/1200x630/30" alt="Board Delights AZ Project Hero" class="w-full h-auto opacity-90 hover:opacity-100 transition-opacity">
+            </div>
+        </section>
+
+        <!-- 2. Context & Business Challenge -->
+        <section class="mb-24">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <!-- Left Column -->
+                <div>
+                    <h3 class="text-lg font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400 mb-2">Context</h3>
+                    <p class="text-xl font-bold mb-4">A local favorite scaling from social media to structured booking.</p>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-6 text-sm">
+                        Board Delights AZ is a charcuterie catering company in Arizona. As demand grew, they needed to transition from manual Instagram DMs to a scalable online system that elevated their premium brand value.
+                    </p>
+                    <div class="bg-gray-50 dark:bg-gray-800 p-5 rounded-lg border-l-4 border-purple-500">
+                        <p class="text-sm text-gray-600 dark:text-gray-400"><strong>Goal:</strong> Bridge the gap between social media interest and final booking.</p>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div>
+                    <h3 class="text-lg font-bold uppercase tracking-wider text-red-500 dark:text-red-400 mb-2">The Problem</h3>
+                    <p class="text-xl font-bold mb-4">Users were ready to buy—but couldn’t quickly figure out how.</p>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-4 text-sm">
+                        Potential customers arrived with intent but encountered friction that slowed or stopped their decision-making.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="text-sm">
+                            <p class="font-bold mb-1">Sticking Points:</p>
+                            <ul class="text-gray-500 list-disc pl-4 space-y-1">
+                                <li>Hidden pricing</li>
+                                <li>Unclear services</li>
+                                <li>Ambiguous steps</li>
+                            </ul>
+                        </div>
+                        <div class="text-sm">
+                            <p class="font-bold mb-1">Why it mattered:</p>
+                            <p class="text-gray-500 italic">Lower booking confidence and higher drop-off rates.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Research Objectives -->
+        <section class="mb-24">
+            <div class="bg-gray-50 dark:bg-gray-900/50 rounded-2xl p-8 md:p-12">
+                <h2 class="text-2xl font-bold mb-8">Research Objectives</h2>
+                <p class="mb-8 text-gray-600 dark:text-gray-300 leading-relaxed">
+                    Initial business challenges revealed consistent breakdowns in how users evaluated, compared, and committed to services. I started by basing research objectives on the previous hurdles that users encountered.
+                    <br><br>
+                    The findings indicated gaps not just in content, but in how information supported decision-making. This mindset led specific research questions being developed to better understand how users assess value, what reduces hesitation, how information should be structured, and what builds trust in a premium catering context.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-100 dark:bg-blue-900 flex items-center justify-center text-blue-600 dark:text-blue-300 font-bold">1</span>
+                        <p class="text-lg">What information hierarchy best supports fast, confident decision-making?</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-100 dark:bg-blue-900 flex items-center justify-center text-blue-600 dark:text-blue-300 font-bold">2</span>
+                        <p class="text-lg">What information reduces hesitation before booking?</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-100 dark:bg-blue-900 flex items-center justify-center text-blue-600 dark:text-blue-300 font-bold">3</span>
+                        <p class="text-lg">How do customers evaluate quality when ordering catering online?</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-100 dark:bg-blue-900 flex items-center justify-center text-blue-600 dark:text-blue-300 font-bold">4</span>
+                        <p class="text-lg">What builds trust quickly in premium food services?</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Research Approach -->
+        <section class="mb-24">
+            <h2 class="text-3xl font-bold mb-4">Research Approach</h2>
+            <p class="text-xl font-bold mb-4">I used multiple methods to understand where users got stuck—and why.</p>
+            <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-10 text-sm">
+                To identify decision friction, I combined business context, real customer behavior, and usability evaluation.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Card A -->
+                <div class="research-card bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 p-6 rounded-xl">
+                    <div class="text-purple-600 dark:text-purple-400 mb-4"><i data-feather="user" class="w-8 h-8"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Stakeholder Interview</h3>
+                    <p class="text-sm text-gray-500 mb-4">Participant: Business Owner</p>
+                    <div class="space-y-2">
+                        <p class="text-sm font-medium">Purpose:</p>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Understand operational challenges, recurring customer questions, and brand positioning goals.</p>
+                    </div>
+                </div>
+
+                <!-- Card B -->
+                <div class="research-card bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 p-6 rounded-xl">
+                    <div class="text-purple-600 dark:text-purple-400 mb-4"><i data-feather="message-circle" class="w-8 h-8"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Customer Conversations</h3>
+                    <p class="text-sm text-gray-500 mb-4">Analysis of ~20 customer inquiries (Instagram DMs & email threads)</p>
+                    <div class="space-y-2">
+                        <p class="text-sm font-medium">Identified:</p>
+                        <ul class="text-sm text-gray-600 dark:text-gray-300 list-disc pl-4 space-y-1">
+                            <li>FAQ patterns</li>
+                            <li>Points of confusion</li>
+                            <li>Service comparison behaviors</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card C -->
+                <div class="research-card bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 p-6 rounded-xl">
+                    <div class="text-purple-600 dark:text-purple-400 mb-4"><i data-feather="search" class="w-8 h-8"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Heuristic Evaluation</h3>
+                    <p class="text-sm text-gray-500 mb-4">System Visibility & Consistency</p>
+                    <div class="space-y-2">
+                        <p class="text-sm font-medium">Purpose:</p>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Identify structural friction and trust gaps (e.g., system status visibility, consistency standards).</p>
+                    </div>
+                </div>
+
+                <!-- Card D -->
+                <div class="research-card bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 p-6 rounded-xl">
+                    <div class="text-purple-600 dark:text-purple-400 mb-4"><i data-feather="bar-chart-2" class="w-8 h-8"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Competitive Audit</h3>
+                    <p class="text-sm text-gray-500 mb-4">3 Catering Sites Compared</p>
+                    <div class="space-y-2">
+                        <p class="text-sm font-medium">Compared:</p>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Pricing visibility, service differentiation, and booking pathways to find industry norms.</p>
+                    </div>
+                </div>
+
+                <!-- Card E -->
+                <div class="research-card bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 p-6 rounded-xl">
+                    <div class="text-purple-600 dark:text-purple-400 mb-4"><i data-feather="layout" class="w-8 h-8"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Iterative Prototype Testing</h3>
+                    <p class="text-sm text-gray-500 mb-4">3 Iterations</p>
+                    <div class="space-y-2">
+                        <p class="text-sm font-medium">Tasks Observed:</p>
+                        <ul class="text-sm text-gray-600 dark:text-gray-300 list-disc pl-4 space-y-1">
+                            <li>Locate pricing</li>
+                            <li>Select appropriate service</li>
+                            <li>Identify next steps</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card F -->
+                <div class="research-card bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 p-6 rounded-xl">
+                    <div class="text-purple-600 dark:text-purple-400 mb-4"><i data-feather="check-circle" class="w-8 h-8"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Pilot Validation</h3>
+                    <p class="text-sm text-gray-500 mb-4">Real-world usage</p>
+                    <div class="space-y-2">
+                        <p class="text-sm font-medium">Outcome:</p>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Observed natural task completion with reduced clarification needs.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 p-4 bg-yellow-50 dark:bg-yellow-900/10 rounded-lg border border-yellow-100 dark:border-yellow-900/30">
+                <p class="text-sm text-yellow-800 dark:text-yellow-200"><strong>⚠️ Research Constraints:</strong> Limited participant access, Capstone timeline, Small business data limitations. (Framed as realistic scope, not weakness.)</p>
+            </div>
+        </section>
+
+        <!-- 5. Synthesis Process -->
+        <section class="mb-24">
+            <h2 class="text-3xl font-bold mb-4">Synthesis</h2>
+            <p class="text-xl font-bold mb-4">User friction wasn’t random—it happened at predictable decision moments.</p>
+            <div class="mb-10 max-w-4xl">
+                <p class="text-gray-600 dark:text-gray-300 leading-relaxed text-sm">
+                    Patterns were identified by clustering repeated questions and hesitation points across customer messages and testing sessions.
+                </p>
+            </div>
+
+            <p class="text-lg font-semibold mb-6">Breakdown Stages:</p>
+
+            <div class="flex flex-col md:flex-row gap-4 items-stretch justify-between">
+                <div class="flex-1 bg-gray-50 dark:bg-gray-800 p-6 rounded-xl w-full">
+                    <h3 class="font-bold text-lg mb-2 text-purple-700 dark:text-purple-400">Value Assessment</h3>
+                    <p class="text-sm font-semibold text-gray-900 dark:text-gray-100 mb-3 italic">(Can I justify this purchase?)</p>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
+                        Users struggled to locate pricing and compare options, making it difficult to evaluate whether the service aligned with their expectations and budget.
+                    </p>
+                </div>
+                <div class="hidden md:flex items-center text-gray-300 dark:text-gray-600"><i data-feather="arrow-right" class="w-6 h-6"></i></div>
+                <div class="md:hidden flex justify-center text-gray-300 dark:text-gray-600"><i data-feather="arrow-down" class="w-6 h-6"></i></div>
+                
+                <div class="flex-1 bg-gray-50 dark:bg-gray-800 p-6 rounded-xl w-full">
+                    <h3 class="font-bold text-lg mb-2 text-purple-700 dark:text-purple-400">Trust Formation</h3>
+                    <p class="text-sm font-semibold text-gray-900 dark:text-gray-100 mb-3 italic">(Do I trust this business?)</p>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
+                        Visual inconsistencies and lack of clear structure reduced perceived professionalism, causing users to question quality.
+                    </p>
+                </div>
+                <div class="hidden md:flex items-center text-gray-300 dark:text-gray-600"><i data-feather="arrow-right" class="w-6 h-6"></i></div>
+                <div class="md:hidden flex justify-center text-gray-300 dark:text-gray-600"><i data-feather="arrow-down" class="w-6 h-6"></i></div>
+
+                <div class="flex-1 bg-gray-50 dark:bg-gray-800 p-6 rounded-xl w-full">
+                    <h3 class="font-bold text-lg mb-2 text-purple-700 dark:text-purple-400">Action Clarity</h3>
+                    <p class="text-sm font-semibold text-gray-900 dark:text-gray-100 mb-3 italic">(How do I move forward?)</p>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
+                        Unclear next steps and booking pathways interrupted momentum, leading users to pause or seek clarification before committing.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Key Findings -->
+        <section class="mb-24">
+            <h2 class="text-3xl font-bold mb-4">Key Findings</h2>
+            <p class="text-xl font-bold mb-10">Critical breakdowns in evaluation, trust, and momentum.</p>
+            
+            <div class="space-y-8">
+                <!-- Finding 1 -->
+                <div class="bg-white dark:bg-gray-900 finding-border p-6 md:p-8 shadow-sm rounded-r-xl">
+                    <h3 class="text-xl font-bold mb-4">Finding 1: Pricing visibility acts as a trust signal</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-gray-400 mb-2">What I observed</h4>
+                            <ul class="list-disc pl-4 text-gray-600 dark:text-gray-300 space-y-1">
+                                <li>Several users asked "Do you have a price list?" even after browsing</li>
+                                <li>One user paused and said they would "probably just message the business" instead of continuing</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-purple-600 dark:text-purple-400 mb-2">What this means</h4>
+                            <p class="text-gray-600 dark:text-gray-300 font-medium">Users use pricing transparency as a quick way to judge legitimacy and quality.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-gray-400 mb-2">Why It Matters</h4>
+                            <p class="text-gray-600 dark:text-gray-300">When these signals are unclear, users pause before stating they would "probably just message the business" instead of continuing.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Finding 2 -->
+                <div class="bg-white dark:bg-gray-900 finding-border p-6 md:p-8 shadow-sm rounded-r-xl">
+                    <h3 class="text-xl font-bold mb-4">Finding 2: Undifferentiated services increase cognitive load</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-gray-400 mb-2">What I observed</h4>
+                            <ul class="list-disc pl-4 text-gray-600 dark:text-gray-300 space-y-1">
+                                <li>Users struggled to distinguish between catering, grazing tables, and XL boards</li>
+                                <li>Users spent more time comparing options before selecting</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-purple-600 dark:text-purple-400 mb-2">What this means</h4>
+                            <p class="text-gray-600 dark:text-gray-300 font-medium">When service options aren't clearly differentiated, it forces users to stop and figure out the differences themselves.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-gray-400 mb-2">Why it matters</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Increased cognitive effort slows decision-making and raises the likelihood of hesitation or abandonment.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Finding 3 -->
+                <div class="bg-white dark:bg-gray-900 finding-border p-6 md:p-8 shadow-sm rounded-r-xl">
+                    <h3 class="text-xl font-bold mb-4">Finding 3: Ambiguous next steps stop momentum</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-gray-400 mb-2">What I observed</h4>
+                            <ul class="list-disc pl-4 text-gray-600 dark:text-gray-300 space-y-1">
+                                <li>Booking pathways were not immediately visible or intuitive</li>
+                                <li>Users frequently paused or exited the flow instead of choosing a next step</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-purple-600 dark:text-purple-400 mb-2">What this means</h4>
+                            <p class="text-gray-600 dark:text-gray-300 font-medium">Even after deciding, users require immediate direction. Without it, momentum is lost.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-gray-400 mb-2">Why it matters</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Interruptions at this stage prevent users from converting, even when purchase intent is high.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Insight -> Design Translation -->
+        <section class="mb-24">
+            <h2 class="text-3xl font-bold mb-4">Insight → Design</h2>
+            <p class="text-xl font-bold mb-8">Users didn’t lack interest—they lacked immediate clarity.</p>
+
+            <div class="bg-purple-900 text-white rounded-2xl p-8 md:p-12 mb-12">
+                <div class="max-w-3xl">
+                    <h3 class="text-purple-200 uppercase tracking-widest text-sm font-bold mb-4">Core Insight</h3>
+                    <p class="text-2xl md:text-3xl font-light leading-snug">
+                        Within the first <span class="font-bold text-white">10 seconds</span>, users must be able to understand:
+                        <br>
+                        • What the business offers
+                        <br>
+                        • How services differ
+                        <br>
+                        • What it costs (or where to find pricing)
+                        <br>
+                        • How to move forward
+                    </p>
+                </div>
+            </div>
+
+            <p class="text-lg font-bold mb-6">How this shaped design:</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Design Decisions</h3>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-3">
+                            <i data-feather="check" class="text-green-500 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <span class="font-bold block">Structured product distinctions</span>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Clearly separated catering, grazing tables, and board options to reduce comparison effort and help users quickly identify the right service.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-feather="check" class="text-green-500 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <span class="font-bold block">Simplified and guided navigation pathways</span>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Made next steps visible and intuitive, allowing users to move from browsing to booking without hesitation.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-feather="check" class="text-green-500 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <span class="font-bold block">Unified visual system</span>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Applied consistent typography, layout, and spacing to reinforce professionalism and build immediate trust.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-feather="check" class="text-green-500 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <span class="font-bold block">Content reduction and prioritization</span>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Removed non-essential information to surface key decision-making content—pricing, services, and next steps—within initial view.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-gray-50 dark:bg-gray-800 p-8 rounded-xl flex items-center justify-center">
+                    <div class="text-center">
+                        <i data-feather="pen-tool" class="w-10 h-10 mx-auto mb-4 text-gray-400"></i>
+                        <h4 class="font-bold mb-2">Design Philosophy</h4>
+                        <p class="text-sm text-gray-500 dark:text-gray-400 italic">This redesign prioritized decision clarity and cognitive ease, ensuring users could quickly understand, evaluate, and act without unnecessary friction or visual distraction.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Validation & Iteration -->
+        <section class="mb-24">
+            <h2 class="text-3xl font-bold mb-4">Iteration</h2>
+            <p class="text-xl font-bold mb-10">Each iteration reduced hesitation and increased decision speed.</p>
+
+            <!-- Iterations Timeline -->
+            <div class="space-y-12 mb-16">
+                <!-- Iteration 1 -->
+                <div class="relative pl-8 border-l-2 border-purple-100 dark:border-purple-900">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-purple-600"></div>
+                    <h3 class="text-xl font-bold mb-4 text-red-600">Iteration 1 — Confusion</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-gray-400 mb-2">Users struggled to:</h4>
+                            <ul class="list-disc pl-4 text-sm text-gray-600 dark:text-gray-300 space-y-1">
+                                <li>Find pricing</li>
+                                <li>Understand service differences</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-purple-600 dark:text-purple-400 mb-2">Changes:</h4>
+                            <ul class="list-disc pl-4 text-sm text-gray-600 dark:text-gray-300 space-y-1">
+                                <li>Surfaced pricing earlier in the layout</li>
+                                <li>Improved service labeling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Iteration 3 -->
+                <div class="relative pl-8 border-l-2 border-purple-100 dark:border-purple-900">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-purple-600"></div>
+                    <h3 class="text-xl font-bold mb-4 text-green-600">Iteration 3 — Smooth Decisions</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-gray-400 mb-2">Users:</h4>
+                            <ul class="list-disc pl-4 text-sm text-gray-600 dark:text-gray-300 space-y-1">
+                                <li>Moved quickly through tasks</li>
+                                <li>Stopped asking clarification questions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Behavioral Metrics Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center mb-12">
+                <div class="p-6 border border-gray-100 dark:border-gray-800 rounded-xl bg-gray-50 dark:bg-gray-900/30">
+                    <i data-feather="search" class="w-8 h-8 mx-auto text-purple-600 mb-4"></i>
+                    <p class="font-bold mb-1">Effortless Search</p>
+                    <p class="text-sm text-gray-500">Users located pricing with minimal searching</p>
+                </div>
+                <div class="p-6 border border-gray-100 dark:border-gray-800 rounded-xl bg-gray-50 dark:bg-gray-900/30">
+                    <i data-feather="zap" class="w-8 h-8 mx-auto text-purple-600 mb-4"></i>
+                    <p class="font-bold mb-1">Efficient Selection</p>
+                    <p class="text-sm text-gray-500">Users selected services with reduced comparison time</p>
+                </div>
+                <div class="p-6 border border-gray-100 dark:border-gray-800 rounded-xl bg-gray-50 dark:bg-gray-900/30">
+                    <i data-feather="check-circle" class="w-8 h-8 mx-auto text-purple-600 mb-4"></i>
+                    <p class="font-bold mb-1">Inherent Trust</p>
+                    <p class="text-sm text-gray-500">Users proceeded without needing clarification</p>
+                </div>
+            </div>
+
+            <div class="p-8 bg-green-50 dark:bg-green-900/20 rounded-xl border border-green-100 dark:border-green-900/30 text-center">
+                <p class="text-green-800 dark:text-green-200 text-lg font-medium leading-relaxed">
+                    Validation showed that when key decision-making information was immediately accessible, users moved faster, asked fewer questions, and demonstrated greater confidence in committing.
+                </p>
+            </div>
+        </section>
+
+        <!-- 9. Impact -->
+        <section class="mb-24">
+            <h2 class="text-3xl font-bold mb-4">Impact</h2>
+            <p class="text-xl font-bold mb-10">Users moved from browsing → decision without hesitation.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl border border-gray-100 dark:border-gray-700">
+                    <h3 class="font-bold text-lg mb-2">Reduced friction in inquiry volume</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">During testing, users completed tasks without asking the follow-up questions that were previously common in customer DMs and emails.</p>
+                </div>
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl border border-gray-100 dark:border-gray-700">
+                    <h3 class="font-bold text-lg mb-2">Uninterrupted browsing-to-selection flow</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">Users moved from landing on the page to selecting a service without pausing to search for missing information or pricing.</p>
+                </div>
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl border border-gray-100 dark:border-gray-700">
+                    <h3 class="font-bold text-lg mb-2">Immediate service differentiation</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">Clearer distinctions allowed users to identify the correct service level (Catering vs. Boards) within seconds of viewing the options.</p>
+                </div>
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl border border-gray-100 dark:border-gray-700">
+                    <h3 class="font-bold text-lg mb-2">Validation of brand authority</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">Iterative testing showed that the unified system stopped users from questioning business legitimacy before reaching the booking phase.</p>
+                </div>
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl border border-gray-100 dark:border-gray-700 md:col-span-2">
+                    <h3 class="font-bold text-lg mb-2">Established a scalable foundation for growth</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">The structured system supports future expansion without increasing complexity or user confusion.</p>
+                </div>
+            </div>
+
+            <!-- Summary Table: From Insight to Impact -->
+            <div class="bg-purple-50 dark:bg-purple-900/10 rounded-2xl overflow-hidden border border-purple-100 dark:border-purple-900/30 p-8">
+                <h3 class="text-purple-700 dark:text-purple-300 font-bold mb-8 uppercase tracking-wider text-sm">From Insight to Impact</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="flex flex-col">
+                        <p class="font-bold text-gray-900 dark:text-gray-100 mb-1">Unclear pricing</p>
+                        <span class="text-gray-400 mb-1">→ surfaced pricing</span>
+                        <span class="font-bold text-green-600 dark:text-green-400">→ faster value assessment</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <p class="font-bold text-gray-900 dark:text-gray-100 mb-1">Confusing services</p>
+                        <span class="text-gray-400 mb-1">→ structured distinctions</span>
+                        <span class="font-bold text-green-600 dark:text-green-400">→ quicker selection</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <p class="font-bold text-gray-900 dark:text-gray-100 mb-1">Hidden next steps</p>
+                        <span class="text-gray-400 mb-1">→ guided pathways</span>
+                        <span class="font-bold text-green-600 dark:text-green-400">→ smoother conversion</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <p class="font-bold text-gray-900 dark:text-gray-100 mb-1">Visual inconsistency</p>
+                        <span class="text-gray-400 mb-1">→ unified system</span>
+                        <span class="font-bold text-green-600 dark:text-green-400">→ increased trust</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Reflection -->
+        <section class="mb-24 border-t border-gray-200 dark:border-gray-800 pt-12">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-2xl font-bold mb-4">Reflection</h2>
+                <p class="text-xl font-bold mb-6">Shifting focus from interface design to decision-making behavior.</p>
+                <div class="space-y-6 text-gray-600 dark:text-gray-300 leading-relaxed">
+                    <p class="text-sm">
+                        I learned that effective UX isn’t just about providing information—it’s about helping users evaluate, compare, and commit quickly. Working within constraints strengthened my ability to identify patterns quickly and make decisions with imperfect data.
+                    </p>
+                    <div class="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
+                        <p class="font-bold mb-2">Next Steps:</p>
+                        <ul class="text-xs list-disc pl-4 space-y-1">
+                            <li>Validate with larger sample size</li>
+                            <li>Introduce measurable usability metrics</li>
+                            <li>Formalize synthesis via affinity mapping</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="flex justify-center">
+            <a href="/portfolio.html" class="px-6 py-3 bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 rounded-lg font-medium transition-colors flex items-center gap-2">
+                <i data-feather="arrow-left"></i>
+                Back to Portfolio
+            </a>
+        </div>
+    </main>
+
+    <custom-footer></custom-footer>
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
